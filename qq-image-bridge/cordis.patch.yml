@@ -1,0 +1,3 @@
+- insert:
+    - id: qq-image-bridge
+      name: '@local/qq-image-bridge'

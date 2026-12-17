@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "QQ image drop bridge",
+    "description": "Drag a picture from QQ into the chat box and it attaches normally. QQ labels a dragged PNG as .jpg and image/jpeg, which the Host refuses as a declared-type mismatch; this plugin checks the real bytes before the upload leaves the page and corrects only the label, without re-encoding or touching the bytes. Pictures in a format the composer cannot take at all (BMP, an untyped temporary file) are converted to PNG instead, and a drop the composer could not classify is handed back as an ordinary drop. Correct PNG, JPG, WebP, and GIF files, folders, and non-image files are never modified. Everything runs inside this page: no extra upload and no model request.",
+    "detail": "docs/DETAIL.md"
+  }
+}
